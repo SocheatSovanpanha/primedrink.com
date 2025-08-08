@@ -1,0 +1,105 @@
+.navbar-brand img{
+    width: 100px;
+    margin-left: -60px;
+    top: 15px;
+    position: absolute;
+    left: 50%;
+}
+.card1-img{
+    width: 200px;
+    height: 200px;
+    border-radius: 0 ;
+    margin: 10px auto 0px auto;
+}
+.card-body{
+    margin: auto;
+    text-align: center;
+    padding: 2rem 2rem;
+}
+.card2{
+    width: 200px;
+    height: 200px;
+    border-radius: 0 ;
+    margin: 10px auto 0px auto;
+}
+.section-text{
+    text-align: justify;
+    margin-bottom: 200px;
+    margin-top: 50px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 2rem;
+}
+.section2{
+    text-align: justify;
+    margin-bottom: 200px;
+    margin-top: 50px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 1rem;
+}
+.section-login{
+    margin-bottom: 100px;
+    margin-top: 50px;   
+}
+.card10{
+    margin-left: 200px;
+    margin: center;
+}
+.section-text1{
+    text-align: center;
+    margin-bottom: -105px;
+    margin-top: 50px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 12rem;
+}
+.cardb img{
+    width: 1000px;
+}
+.card-body1{
+    text-align: center;
+    margin-bottom: -105px;
+    margin-top: 50px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 1rem;
+}
+.card-title2{
+    text-align: center;
+    font-size: 3rem;
+}
+
+  .card1:hover {
+    transform: translateY(-15px); 
+    box-shadow: 0 8px 12px rgba(0, 0, 0, 0.3); 
+  }
+  .card2:hover {
+    transform: translateY(-15px); 
+    box-shadow: 0 8px 12px rgba(0, 0, 0, 0.3);
+  }
+.nav-link {
+    position: relative; 
+    color: #333;
+    font-weight: 500;
+    text-decoration: none; 
+    padding-bottom: 5px; 
+    transition: color 0.3s ease;
+  }
+  
+  .nav-link:hover {
+    color: #000000; 
+  }
+  
+
+  .nav-link::after {
+    content: ""; 
+    position: absolute;
+    bottom: 0; 
+    left: 0;
+    width: 0; 
+    height: 2px; 
+    background-color: #000000; 
+    transition: width 0.3s ease; 
+  }
+  
+  .nav-link:hover::after {
+    width: 100%;
+  }
+  
